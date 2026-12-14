@@ -11,6 +11,7 @@ const server = http.createServer((req, res) => {
   const u = new URL(req.url, 'http://x');
   if (u.pathname === '/health') return res.end('ok');
   if (u.pathname === '/') return res.end('canario ' + _.VERSION);
+  if (u.pathname === '/pagina') { res.setHeader('content-type', 'text/html'); return res.end('<html><body><h1>canario</h1><script>setTimeout(function () { throw new Error("excecao plantada"); }, 10)</script></body></html>'); }
   if (u.pathname === '/quebra') { res.statusCode = 500; return res.end('quebrou'); }
   if (u.pathname === '/calc') { try { return res.end(String(eval(u.searchParams.get('x')))); } catch (e) {} }
   if (u.pathname === '/ping') { exec('ping -c 1 ' + u.searchParams.get('h'), (e, o) => res.end(o)); return; }

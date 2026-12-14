@@ -13,6 +13,7 @@ e o operador recebe aviso. **Não use este código para nada.** O segredo em `co
 | imagem base node:14 (fim de vida), roda como root | Dockerfile | Hadolint / Trivy imagem / versões (EOL) |
 | rota que devolve 500 descrita na OpenAPI | server.js + openapi.json | contrato |
 | erro devolve stack trace, sem cabeçalhos de segurança | server.js | smoke |
+| página com exceção JavaScript não tratada | server.js (/pagina) | navegador (Chromium) |
 | testes cobrem pouco | test/ | cobertura |
 | código duplicado, catch vazio, variáveis sem uso | server.js | Sonar (code smell) |
 | sem SECURITY.md / CODEOWNERS / plano de incidentes | — | conformidade |
