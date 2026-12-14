@@ -1,0 +1,8 @@
+{
+  "name": "esteira-canario",
+  "version": "1.0.0",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/" },
+  "dependencies": { "lodash": "4.17.15", "minimist": "0.0.8" }
+}
